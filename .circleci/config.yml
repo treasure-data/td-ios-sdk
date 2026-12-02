@@ -113,45 +113,45 @@ commands:
 
 jobs:
   test_ios26:
+    resource_class: m4pro.medium
     macos:
       xcode: "26.1.0"
-      resource_class: m4pro.medium
     steps:
       - run_tests_flow:
           os: "26.1"
           simulator: "iPhone 17"
 
   test_ios18:
+    resource_class: m4pro.medium
     macos:
       xcode: "16.4.0"
-      resource_class: m4pro.medium
     steps:
       - run_tests_flow:
           os: "18.5"
           simulator: "iPhone 16"
 
   test_ios17:
+    resource_class: m4pro.medium
     macos:
       xcode: "15.4.0"
-      resource_class: m4pro.medium
     steps:
       - run_tests_flow:
           os: "17.5"
           simulator: "iPhone 15"
 
   test_ios16:
+    resource_class: m4pro.medium
     macos:
       xcode: "15.4.0"
-      resource_class: m4pro.medium
     steps:
       - run_tests_flow:
           os: "16.4"
           simulator: "iPhone 14"
 
   test_ios15:
+    resource_class: m4pro.medium
     macos:
       xcode: "14.3.1"
-      resource_class: m4pro.medium
     steps:
       - run_tests_flow:
           os: "15.5"
