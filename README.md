@@ -32,7 +32,7 @@ $ gem install cocoapods
 Next, add this line in your Podfile.
 
 ```
-pod 'TreasureData-iOS-SDK', '= 1.4.0'
+pod 'TreasureData-iOS-SDK', '= 1.5.0'
 ```
 
 Add this line to your Podfile (usually at the beginning of the file).
@@ -54,7 +54,7 @@ You can install either via Xcode: File > Swift Packages > Add Package Dependency
 
 Or add this line to `dependencies` array in Package.swift file:
 ```
-.package(url: "https://github.com/treasure-data/td-ios-sdk.git", .upToNextMajor(from: "1.4.0"))
+.package(url: "https://github.com/treasure-data/td-ios-sdk.git", .upToNextMajor(from: "1.5.0"))
 ```
 
 ### Framework
@@ -571,7 +571,7 @@ These can be opted back in by calling `enableCustomEvent` or `enableAppLifecycle
 
 ## tvOS
 
-This SDK supports Apple tvOS version 12 and up. APIs and their behaviors are largely the same as being used in iOS application, except:
+This SDK supports Apple tvOS version 15 and up. APIs and their behaviors are largely the same as being used in iOS application, except:
 
 ! In tvOS, cache storage is stored in cache directory which can be purged at any time. It is highly recommended to call upload events APIs as requently as possible to prevent loss of data.
 
@@ -579,25 +579,26 @@ This SDK supports Apple tvOS version 12 and up. APIs and their behaviors are lar
 
 #### iOS
 
-| iOS Version | v0.8.0             | v0.9.0             | v1.0.1             | v1.1.0             | v1.1.1             | v1.2.0 & v1.2.1    | v1.3.0             | v1.4.0             |
-| :---------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- |
-| 27          | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | :white_check_mark: |
-| 26          | not tested         | not tested         | not tested         | not tested         | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 18          | not tested         | not tested         | not tested         | not tested         | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 17          | not tested         | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 16          | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 15          | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 14          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | not tested         | not tested         |
-| 13          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | not tested         | not tested         | not tested         |
-| 12          | :white_check_mark: | :white_check_mark: | :white_check_mark: | not tested         | not tested         | not tested         | not tested         | not tested         |
-| 11          | :white_check_mark: | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         |
-| 10          | :white_check_mark: | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         |
-| 9           | :white_check_mark: | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         |
-| 8           | :white_check_mark: | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         |
-| 7           | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         |
+| iOS Version | v1.0.1             | v1.1.0             | v1.1.1             | v1.2.0 & v1.2.1    | v1.3.0             | v1.4.0             | v1.5.0             |
+| :---------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- |
+| 27          | not tested         | not tested         | not tested         | not tested         | not tested         | :white_check_mark: | :white_check_mark: |
+| 26          | not tested         | not tested         | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 18          | not tested         | not tested         | not tested         | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 17          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 16          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 15          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 14          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | not tested         | not tested         | not supported      |
+| 13          | :white_check_mark: | :white_check_mark: | :white_check_mark: | not tested         | not tested         | not tested         | not supported      |
+| 12          | :white_check_mark: | not tested         | not tested         | not tested         | not tested         | not tested         | not supported      |
+| 11          | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not supported      |
+| 10          | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not supported      |
+| 9           | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not supported      |
+| 8           | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not supported      |
+| 7           | not tested         | not tested         | not tested         | not tested         | not tested         | not tested         | not supported      |
 
 #### tvOS
 
-| tvOS Version | v0.8.0             | v0.9.0             | v1.0.1             | v1.1.0             | v1.1.1             | v1.2.0 & v1.2.1    |
-| :----------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- |
-| 12 and up    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| tvOS Version | v1.0.1             | v1.1.0             | v1.1.1             | v1.2.0 & v1.2.1    | v1.5.0             |
+| :----------- | :----------------- | :----------------- | :----------------- | :----------------- | :----------------- |
+| 12 and up    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | not supported      |
+| 15 and up    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |

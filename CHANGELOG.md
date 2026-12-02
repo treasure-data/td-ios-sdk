@@ -1,5 +1,12 @@
 # Change Log
 
+## version 1.5.0
+_2026-12-02_
+
+* Fix resetUniqId to record previous td_uuid in forget_device_uuid event
+* Update PrivacyInfo.xcprivacy
+
+
 
 ## version 1.4.0
 _2026-10-20_

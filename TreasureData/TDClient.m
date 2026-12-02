@@ -13,7 +13,7 @@
 #import "TDClient.h"
 @import GZIP;
 
-static NSString *version = @"1.3.0";
+static NSString *version = @"1.5.0";
 
 @implementation TDClient
 
